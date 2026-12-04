@@ -1,0 +1,56 @@
+fine_id,trip_id,fine_type,amount,issued_at,status
+1,1,Illegal Parking,1500.00,2025-02-05 09:03:58,unpaid
+2,1,Speeding,1500.00,2025-02-05 18:07:58,unpaid
+3,1,Running a Red Light,3000.00,2025-02-07 00:01:58,unpaid
+4,3,Illegal Parking,2250.00,2025-03-03 03:17:55,unpaid
+5,4,Running a Red Light,3000.00,2025-03-04 03:06:34,unpaid
+6,5,Excessive Interior Soiling,1800.00,2025-03-07 14:39:18,unpaid
+7,5,Speeding,1500.00,2025-03-08 20:33:18,paid
+8,5,Running a Red Light,3000.00,2025-03-09 03:41:18,unpaid
+9,7,Illegal Parking,2250.00,2025-04-18 05:31:13,paid
+10,8,Bus Lane Violation,1500.00,2025-05-07 07:49:18,paid
+11,12,Prohibited Drop-off,2000.00,2025-07-19 20:13:29,unpaid
+12,13,Running a Red Light,1500.00,2025-08-23 16:46:03,unpaid
+13,13,Unauthorized Driver,7500.00,2025-08-23 23:46:03,unpaid
+14,14,Smoking in Vehicle,3500.00,2025-08-25 07:14:02,paid
+15,16,Unauthorized Driver,5000.00,2025-09-07 23:04:32,paid
+16,16,Illegal Parking,3000.00,2025-09-09 00:41:32,paid
+17,17,Unauthorized Driver,5000.00,2025-09-12 00:00:43,paid
+18,17,Running a Red Light,1500.00,2025-09-13 11:20:43,paid
+19,17,Prohibited Drop-off,1200.00,2025-09-15 06:43:43,unpaid
+20,19,Illegal Parking,3000.00,2025-09-29 07:38:48,unpaid
+21,20,Running a Red Light,1500.00,2025-10-29 06:25:41,paid
+22,21,Smoking in Vehicle,3500.00,2025-11-05 15:08:38,paid
+23,21,Unauthorized Driver,7500.00,2025-11-08 09:21:38,paid
+24,21,Speeding,1500.00,2025-11-10 03:25:38,paid
+25,22,Prohibited Drop-off,1200.00,2025-11-11 09:05:07,paid
+26,23,Illegal Parking,1500.00,2025-11-13 10:42:54,paid
+27,25,Excessive Interior Soiling,1800.00,2025-12-28 07:12:57,paid
+28,26,Excessive Interior Soiling,1800.00,2026-01-04 04:59:03,unpaid
+29,28,Bus Lane Violation,2250.00,2026-01-08 03:51:36,unpaid
+30,27,Smoking in Vehicle,5000.00,2026-01-09 17:20:46,paid
+31,30,Bus Lane Violation,2250.00,2026-01-23 12:04:56,unpaid
+32,31,Bus Lane Violation,1500.00,2026-02-23 20:10:13,paid
+33,32,Unauthorized Driver,5000.00,2026-02-25 21:59:02,paid
+34,33,Illegal Parking,2250.00,2026-03-02 08:22:02,paid
+35,33,Excessive Interior Soiling,2700.00,2026-03-04 18:48:02,unpaid
+36,34,Speeding,1500.00,2026-03-25 16:31:33,unpaid
+37,34,Illegal Parking,1500.00,2026-03-26 02:26:33,paid
+38,34,Prohibited Drop-off,2000.00,2026-03-28 01:55:33,unpaid
+39,37,Unauthorized Driver,7500.00,2026-04-24 20:14:41,paid
+40,37,Speeding,1500.00,2026-04-25 19:56:41,paid
+41,38,Speeding,2250.00,2026-05-03 09:06:46,unpaid
+42,41,Prohibited Drop-off,2000.00,2026-06-17 22:57:37,unpaid
+43,43,Speeding,1500.00,2026-06-28 06:30:25,paid
+44,44,Speeding,750.00,2026-07-04 01:56:27,paid
+45,45,Bus Lane Violation,1500.00,2026-07-12 16:38:28,unpaid
+46,46,Illegal Parking,1500.00,2026-07-28 12:04:52,paid
+47,47,Illegal Parking,2250.00,2026-08-10 01:44:50,paid
+48,47,Excessive Interior Soiling,2700.00,2026-08-12 23:52:50,paid
+49,48,Smoking in Vehicle,5000.00,2026-08-15 15:18:16,unpaid
+50,48,Bus Lane Violation,2250.00,2026-08-16 11:16:16,paid
+51,48,Unauthorized Driver,5000.00,2026-08-18 13:09:16,unpaid
+52,49,Running a Red Light,3000.00,2026-10-02 07:19:55,unpaid
+53,49,Smoking in Vehicle,5000.00,2026-10-04 05:37:55,paid
+54,50,Prohibited Drop-off,2000.00,2026-10-04 08:45:15,paid
+55,50,Excessive Interior Soiling,1800.00,2026-10-08 12:16:15,unpaid
