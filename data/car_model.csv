@@ -1,0 +1,51 @@
+model_id,class_id,brand,model_name,seats,transmission,fuel_type,trunk_volume
+1,1,Lada,Granta,5,MT,petrol,520
+2,1,Lada,Vesta,5,MT,petrol,480
+3,1,Hyundai,Solaris,5,AT,petrol,480
+4,1,Kia,Rio,5,AT,petrol,480
+5,1,Renault,Logan,5,MT,petrol,510
+6,1,Volkswagen,Polo Liftback,5,AT,petrol,530
+7,1,Chevrolet,Cobalt,5,AT,petrol,563
+8,1,Changan,Alsvin,5,AT,petrol,390
+9,1,Datsun,on-DO,5,MT,petrol,530
+10,2,Skoda,Rapid,5,AT,petrol,530
+11,2,Hyundai,Elantra,5,AT,petrol,474
+12,2,Kia,Cerato,5,AT,petrol,502
+13,2,Toyota,Corolla,5,AT,petrol,470
+14,2,Geely,Emgrand,5,AT,petrol,500
+15,2,Chery,Arrizo 8,5,AT,petrol,455
+16,2,Omoda,S5,5,AT,petrol,482
+17,2,Toyota,Prius,5,AT,hybrid,502
+18,2,Nissan,Leaf,5,AT,electric,435
+19,3,Skoda,Octavia,5,AT,petrol,600
+20,3,Kia,K5,5,AT,petrol,510
+21,3,Hyundai,Sonata,5,AT,petrol,510
+22,3,Mazda,6,5,AT,petrol,429
+23,3,Toyota,Camry Hybrid,5,AT,hybrid,524
+24,3,Volkswagen,Jetta,5,AT,petrol,510
+25,3,Haval,Jolion,5,AT,petrol,337
+26,3,Hyundai,Ioniq 5,5,AT,electric,527
+27,4,BMW,520i,5,AT,petrol,530
+28,4,Mercedes-Benz,E 200,5,AT,petrol,540
+29,4,Audi,A6 45 TFSI,5,AT,petrol,530
+30,4,Genesis,G80,5,AT,petrol,424
+31,4,Lexus,ES 300h,5,AT,hybrid,454
+32,4,Volvo,S90 Recharge,5,AT,hybrid,431
+33,4,Hongqi,H5,5,AT,petrol,500
+34,4,BMW,i4 eDrive40,5,AT,electric,470
+35,5,Haval,F7,5,AT,petrol,329
+36,5,Geely,Monjaro,5,AT,petrol,562
+37,5,Chery,Tiggo 7 Pro Max,5,AT,petrol,475
+38,5,Hyundai,Tucson,5,AT,petrol,539
+39,5,Kia,Sportage,5,AT,petrol,587
+40,5,Toyota,RAV4 Hybrid,5,AT,hybrid,580
+41,5,Mitsubishi,Outlander PHEV,5,AT,hybrid,463
+42,5,Nissan,X-Trail,5,AT,petrol,565
+43,5,Suzuki,Jimny,4,MT,petrol,85
+44,6,Hyundai,Staria,8,AT,petrol,831
+45,6,Kia,Carnival,8,AT,petrol,627
+46,6,Toyota,Alphard Hybrid,7,AT,hybrid,575
+47,6,GAC,M8,7,AT,petrol,390
+48,6,Honda,Odyssey,8,AT,petrol,929
+49,6,Honda,Stepwgn e:HEV,7,AT,hybrid,
+50,6,Toyota,Sienna Hybrid,8,AT,hybrid,949
