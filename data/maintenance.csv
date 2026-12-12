@@ -1,0 +1,58 @@
+maintenance_id,car_id,maintenance_type,start_date,end_date,cost,description
+1,36,12V Battery Replacement,2025-01-24 17:09:00,2025-01-24 18:23:00,15900.00,Installed a new battery and checked charging voltage.
+2,4,Interior Deep Cleaning,2025-01-29 15:05:00,2025-01-29 17:55:00,7700.00,"Cleaned the seats, floor mats, and upholstery."
+3,63,Vehicle Safety Inspection,2025-01-31 09:26:00,2025-01-31 10:55:00,2950.00,"Inspected tires, lights, and emergency equipment."
+4,55,Interior Deep Cleaning,2025-02-14 12:23:00,2025-02-14 14:17:00,7200.00,"Cleaned the seats, floor mats, and upholstery."
+5,67,Telematics Diagnostics,2025-02-20 13:50:00,2025-02-20 15:27:00,3800.00,"Checked GPS tracking, modem signal, and remote locking."
+6,21,Seasonal Tire Change,2025-03-02 09:05:00,2025-03-02 10:20:00,3500.00,Mounted and balanced the seasonal tire set.
+7,59,Wheel Alignment,2025-04-01 16:49:00,2025-04-01 17:55:00,3900.00,Adjusted toe and verified steering wheel alignment.
+8,27,Scheduled Service,2025-04-05 11:44:00,2025-04-05 13:55:00,10650.00,"Replaced filters, changed oil, and checked fluid levels."
+9,54,Cooling System Service,2025-04-12 10:34:00,2025-04-12 13:31:00,8650.00,Flushed coolant and pressure-tested the system.
+10,51,Cooling System Service,2025-05-12 10:53:00,2025-05-12 13:57:00,10900.00,Flushed coolant and pressure-tested the system.
+11,3,12V Battery Replacement,2025-05-26 14:52:00,2025-05-26 16:40:00,15350.00,Installed a new battery and checked charging voltage.
+12,20,Wheel Alignment,2025-07-01 11:53:00,2025-07-01 13:06:00,4150.00,Adjusted toe and verified steering wheel alignment.
+13,46,Seasonal Tire Change,2025-07-08 12:09:00,2025-07-08 13:10:00,3700.00,Mounted and balanced the seasonal tire set.
+14,41,Vehicle Safety Inspection,2025-07-16 10:33:00,2025-07-16 12:21:00,3700.00,
+15,33,Vehicle Safety Inspection,2025-07-24 09:11:00,2025-07-24 10:46:00,4100.00,"Inspected tires, lights, and emergency equipment."
+16,29,Seasonal Tire Change,2025-07-27 11:26:00,2025-07-27 12:56:00,5000.00,Mounted and balanced the seasonal tire set.
+17,43,Brake Pad Replacement,2025-08-05 15:30:00,2025-08-05 18:28:00,8950.00,Replaced front pads and measured disc wear.
+18,26,Vehicle Safety Inspection,2025-08-21 11:57:00,2025-08-21 13:14:00,3200.00,"Inspected tires, lights, and emergency equipment."
+19,2,Wheel Alignment,2025-10-05 15:34:00,2025-10-05 16:45:00,4000.00,Adjusted toe and verified steering wheel alignment.
+20,41,Vehicle Safety Inspection,2025-10-17 16:34:00,2025-10-17 18:10:00,4850.00,"Inspected tires, lights, and emergency equipment."
+21,24,12V Battery Replacement,2025-11-01 14:48:00,2025-11-01 16:10:00,9850.00,Installed a new battery and checked charging voltage.
+22,11,Windshield Replacement,2025-11-21 14:55:00,2025-11-21 17:26:00,16950.00,Fitted a new windshield and checked the seal.
+23,46,12V Battery Replacement,2025-11-28 10:05:00,2025-11-28 10:58:00,9350.00,Installed a new battery and checked charging voltage.
+24,11,Vehicle Safety Inspection,2025-12-01 12:04:00,2025-12-01 13:56:00,3750.00,"Inspected tires, lights, and emergency equipment."
+25,12,Seasonal Tire Change,2025-12-05 13:03:00,2025-12-05 13:49:00,3150.00,Mounted and balanced the seasonal tire set.
+26,43,Seasonal Tire Change,2025-12-15 12:26:00,2025-12-15 13:50:00,5000.00,Mounted and balanced the seasonal tire set.
+27,56,Brake Pad Replacement,2025-12-15 17:06:00,2025-12-15 19:38:00,17600.00,Replaced front pads and measured disc wear.
+28,56,Seasonal Tire Change,2026-01-08 09:17:00,2026-01-08 10:48:00,5200.00,Mounted and balanced the seasonal tire set.
+29,70,Vehicle Safety Inspection,2026-01-26 17:24:00,2026-01-26 18:46:00,3800.00,"Inspected tires, lights, and emergency equipment."
+30,34,Scheduled Service,2026-02-25 08:56:00,2026-02-25 12:29:00,10150.00,"Replaced filters, changed oil, and checked fluid levels."
+31,22,Interior Deep Cleaning,2026-03-10 10:35:00,2026-03-10 13:04:00,5300.00,"Cleaned the seats, floor mats, and upholstery."
+32,20,Scheduled Service,2026-04-01 08:08:00,2026-04-01 09:50:00,5900.00,
+33,57,Interior Deep Cleaning,2026-04-10 16:10:00,2026-04-10 19:28:00,7200.00,"Cleaned the seats, floor mats, and upholstery."
+34,12,Interior Deep Cleaning,2026-04-26 15:54:00,2026-04-26 18:08:00,4550.00,"Cleaned the seats, floor mats, and upholstery."
+35,69,Windshield Replacement,2026-04-28 12:02:00,2026-04-28 14:39:00,19000.00,Fitted a new windshield and checked the seal.
+36,7,Brake Pad Replacement,2026-05-31 12:03:00,2026-05-31 14:40:00,12800.00,Replaced front pads and measured disc wear.
+37,57,Windshield Replacement,2026-06-07 12:46:00,2026-06-07 17:37:00,16250.00,Fitted a new windshield and checked the seal.
+38,18,Brake Pad Replacement,2026-07-09 15:54:00,2026-07-09 17:41:00,6700.00,Replaced front pads and measured disc wear.
+39,67,Interior Deep Cleaning,2026-07-10 13:57:00,2026-07-10 15:39:00,7650.00,"Cleaned the seats, floor mats, and upholstery."
+40,17,Seasonal Tire Change,2026-08-17 16:57:00,2026-08-17 17:51:00,2850.00,Mounted and balanced the seasonal tire set.
+41,2,Vehicle Safety Inspection,2026-08-29 12:12:00,2026-08-29 14:04:00,2800.00,"Inspected tires, lights, and emergency equipment."
+42,53,Wheel Alignment,2026-09-05 12:28:00,2026-09-05 13:40:00,3850.00,Adjusted toe and verified steering wheel alignment.
+43,59,Interior Deep Cleaning,2026-09-06 09:35:00,2026-09-06 13:30:00,6400.00,"Cleaned the seats, floor mats, and upholstery."
+44,37,Telematics Diagnostics,2026-09-09 13:17:00,2026-09-09 14:27:00,4450.00,"Checked GPS tracking, modem signal, and remote locking."
+45,28,Interior Deep Cleaning,2026-10-11 13:38:00,2026-10-11 15:50:00,6750.00,"Cleaned the seats, floor mats, and upholstery."
+46,30,12V Battery Replacement,2026-10-13 17:02:00,2026-10-13 18:43:00,8000.00,Installed a new battery and checked charging voltage.
+47,30,Scheduled Service,2026-11-07 10:00:00,2026-11-07 13:48:00,8500.00,"Replaced filters, changed oil, and checked fluid levels."
+48,59,Scheduled Service,2026-11-08 12:04:00,2026-11-08 14:45:00,9200.00,"Replaced filters, changed oil, and checked fluid levels."
+49,38,Interior Deep Cleaning,2026-11-08 16:45:00,2026-11-08 18:23:00,5600.00,"Cleaned the seats, floor mats, and upholstery."
+50,42,Telematics Diagnostics,2026-11-24 14:44:00,2026-11-24 15:31:00,4350.00,"Checked GPS tracking, modem signal, and remote locking."
+51,51,Cooling System Service,2026-11-25 10:47:00,2026-11-25 13:11:00,14550.00,
+52,47,Vehicle Safety Inspection,2026-11-29 13:13:00,2026-11-29 14:52:00,3300.00,"Inspected tires, lights, and emergency equipment."
+53,55,Cooling System Diagnostics,2026-12-02 09:10:00,,1900.00,Pressure test in progress.
+54,2,Suspension Repair,2026-12-02 12:28:00,,12650.00,Vehicle is awaiting replacement parts.
+55,47,Bodywork Repair,2026-12-03 10:16:00,,13800.00,Rear bumper repair in progress.
+56,57,Brake System Diagnostics,2026-12-03 13:34:00,,2500.00,Front brake vibration under review.
+57,27,Electrical Diagnostics,2026-12-04 11:22:00,,2700.00,Technician is checking an intermittent warning light.
